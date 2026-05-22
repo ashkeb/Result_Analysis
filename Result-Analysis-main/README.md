@@ -92,9 +92,9 @@ A detailed PDF presentation covering:
 
 ## ✍️ Author
 
-**Aditya BG**  
+**Anush Shanbhag**  
 3rd Year CSE Student — Dayananda Sagar College of Engineering  
-Email: adityabg11@gmail.com 
+Email: anush.shanbhag0506@gmail.com
 
 
 ---
